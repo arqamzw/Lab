@@ -1,0 +1,2 @@
+IF temperature <= 18 TURN_ON HEATER;
+TURN_OFF HEATER @;
