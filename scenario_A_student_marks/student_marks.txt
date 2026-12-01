@@ -1,0 +1,5 @@
+int marks = 85;
+float average = marks / 2.0;
+if (average >= 40) {
+    print(average);
+}
