@@ -1,0 +1,4 @@
+// extra test
+float total = 99.5;
+if (total != 0) print(total);
+/* comment ignored */
